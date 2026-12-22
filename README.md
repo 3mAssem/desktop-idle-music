@@ -4,7 +4,7 @@ its own audio doesn't activate it
 
 cool little terminal
 
-works with any file just edit the name of it (you can find the line easily since i put a comment above it)
+works with any file just edit the name of it (you can find the line easily since i put a comment above it) and sorry for the ps4 varablies i was working as self project.
 
 IMP:
 
