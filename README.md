@@ -11,4 +11,4 @@ IMP:
 MAKE SURE THE AUDIO FILE IS IN THE SAME FOLDER.
 
 
-I extermly sorry since a lot of it is vibe coded i am still learning.
+
